@@ -9,9 +9,9 @@ This artifact assumes Linux or macOS (although we have not tried it on the latte
 On a standard Linux distribution, you will need:
 
 - `git`
-- Rust >= 1.72 (for `drill-rs`)
+- Rust >= 1.95 (for `drill-rs`)
 - `maturin >= 1.9, < 2.0` (for the Python bindings of `drill-rs`)
-- Python >= 3.11 (for `pyrepositoryminer` and the experiment scripts)
+- Python >= 3.12 (for `pyrepositoryminer` and the experiment scripts)
 - A C compiler, `pkg-config`, and OpenSSL development headers (if building `git2` / `pygit2` from source)
 
 If you use Nix with flakes, you can use the provided `flake.nix` (`nix develop`) to enter a development shell with all dependencies installed.
@@ -49,19 +49,7 @@ python3 experiments/synthetic_repos/helpers/print_table.py paper_results/experim
 
 If no path is provided, the script defaults to `paper_results/experiments/synthetic_repos/results.csv`. It also accepts `--backend {gix,git2}` (default: `gix`) and `--seed <int>` (when a CSV contains multiple seeds).
 
-### Figure 2: Merge-type breakdown pie charts (`merge_pies`)
-
-To quickly re-plot the IEEEtran pie charts (`fig2_merge_types_pie.{png,svg,pdf}` and `fig2_merge_types_pie_single_col.{png,svg,pdf}`) from `paper_results/experiments/merge_pies/merge_breakdown.csv` without modifying `paper_results/`:
-
-```bash
-mkdir -p results/merge_pies
-cp paper_results/experiments/merge_pies/merge_breakdown.csv results/merge_pies/
-python3 experiments/merge_pies/run_merge_pies.py \
-  --replot \
-  --output-dir results/merge_pies
-```
-
-### Table V & Figure 3: DAG coverage and commit-iteration throughput (`heseding`)
+### Table V & Figure 4: DAG coverage and commit-iteration throughput (`heseding`)
 
 To quickly re-render Table V from the precomputed results (`paper_results/heseding/results_heseding.json`):
 
@@ -70,7 +58,7 @@ python3 reproduction_studies/heseding2022_commit_iteration_throughput/print_tabl
   paper_results/heseding/results_heseding.json
 ```
 
-To re-plot Figure 3 (`fig3_commit_iteration_throughput.{png,svg,pdf}` and `fig3_commit_iteration_throughput_single_col.{png,svg,pdf}`) from the same JSON into `results/heseding/` (automatically including the `drill-rs (libgit2)` series from `--ablation-json`, which defaults to `paper_results/experiments/backend_ablation/results.json`):
+To re-plot Figure 4 (output files `fig3_commit_iteration_throughput.{png,svg,pdf}` and `fig3_commit_iteration_throughput_single_col.{png,svg,pdf}`) from the same JSON into `results/heseding/` (automatically including the `drill-rs (libgit2)` series from `--ablation-json`, which defaults to `paper_results/experiments/backend_ablation/results.json`):
 
 ```bash
 python3 reproduction_studies/heseding2022_commit_iteration_throughput/plot.py \
@@ -81,19 +69,9 @@ python3 reproduction_studies/heseding2022_commit_iteration_throughput/plot.py \
 
 If no path is provided to `print_table.py`, it defaults to `paper_results/heseding/results_heseding.json`.
 
-### Backend ablation (`backend_ablation`)
+### Figure 5: Multi-core churn scaling (`prm_vs_drillrs_churn_scaling`)
 
-To quickly re-plot `fig_backend_ablation.{png,svg,pdf}` and `fig_backend_ablation_single_col.{png,svg,pdf}` from `paper_results/experiments/backend_ablation/results.json` into `results/backend_ablation/`:
-
-```bash
-python3 experiments/backend_ablation/plot_ablation.py \
-  --input paper_results/experiments/backend_ablation/results.json \
-  --output-dir results/backend_ablation
-```
-
-### Multi-core churn scaling (`prm_vs_drillrs_churn_scaling`)
-
-To quickly re-plot the churn scaling figures (`fig1_churn_scaling.{png,svg,pdf}`, `fig1_churn_scaling_single_col.{png,svg,pdf}`) and regenerate `fig1_churn_scaling_summary.csv` from `paper_results/experiments/prm_vs_drillrs_churn_scaling/results_linux.json` into `results/prm_vs_drillrs_churn_scaling/`:
+To quickly re-plot Figure 5 (output files `fig1_churn_scaling.{png,svg,pdf}`, `fig1_churn_scaling_single_col.{png,svg,pdf}`) and regenerate `fig1_churn_scaling_summary.csv` from `paper_results/experiments/prm_vs_drillrs_churn_scaling/results_linux.json` into `results/prm_vs_drillrs_churn_scaling/`:
 
 ```bash
 python3 experiments/prm_vs_drillrs_churn_scaling/plot_scaling.py \
@@ -101,9 +79,9 @@ python3 experiments/prm_vs_drillrs_churn_scaling/plot_scaling.py \
   --out-dir results/prm_vs_drillrs_churn_scaling
 ```
 
-### PRM libgit2 cache ablation (`cache_ablation`)
+### Table VI: PRM libgit2 cache ablation (`cache_ablation`)
 
-To quickly re-plot `fig_cache_ablation.{png,svg,pdf}`, `fig_cache_ablation_single_col.{png,svg,pdf}`, and regenerate `summary.{csv,md}` into `results/cache_ablation/` from the saved JSON files in `paper_results/experiments/cache_ablation/`:
+To quickly regenerate the Table VI summaries (`summary.{csv,md}`) and plot the companion figures (`fig_cache_ablation.{png,svg,pdf}`, `fig_cache_ablation_single_col.{png,svg,pdf}`) into `results/cache_ablation/` from the saved JSON files in `paper_results/experiments/cache_ablation/`:
 
 ```bash
 python3 experiments/cache_ablation/plot_ablation.py \
@@ -111,9 +89,31 @@ python3 experiments/cache_ablation/plot_ablation.py \
   --output-dir results/cache_ablation
 ```
 
-### RQ3: Linux kernel churn across traversal & merge policies (`rq3_linux_churn_policies`)
+### Table VII: Linux kernel churn across traversal & merge policies (`rq3_linux_churn_policies`)
 
-There is no figure/plot script for `rq3_linux_churn_policies`; the precomputed results live in `paper_results/experiments/rq3_linux_churn_policies/rq3_linux_churn_policies.json` (and `rq3_net.log`).
+There is no figure/plot script for Table VII; the precomputed results live in `paper_results/experiments/rq3_linux_churn_policies/rq3_linux_churn_policies.json` (and `rq3_net.log`).
+
+### Supplementary: Merge-type breakdown pie charts (`merge_pies`, not in PDF)
+
+This plot is not included as a figure in the paper PDF, but its underlying `merge_breakdown.csv` feeds **Table III**. To quickly re-plot the IEEEtran pie charts (`fig2_merge_types_pie.{png,svg,pdf}` and `fig2_merge_types_pie_single_col.{png,svg,pdf}`) from `paper_results/experiments/merge_pies/merge_breakdown.csv` without modifying `paper_results/`:
+
+```bash
+mkdir -p results/merge_pies
+cp paper_results/experiments/merge_pies/merge_breakdown.csv results/merge_pies/
+python3 experiments/merge_pies/run_merge_pies.py \
+  --replot \
+  --output-dir results/merge_pies
+```
+
+### Supplementary: Backend ablation (`backend_ablation`, feeds Figure 4)
+
+Not a standalone figure in the paper PDF; its `drill-rs (git2)` data provides the `drill-rs (libgit2)` series in **Figure 4**. To quickly re-plot `fig_backend_ablation.{png,svg,pdf}` and `fig_backend_ablation_single_col.{png,svg,pdf}` from `paper_results/experiments/backend_ablation/results.json` into `results/backend_ablation/`:
+
+```bash
+python3 experiments/backend_ablation/plot_ablation.py \
+  --input paper_results/experiments/backend_ablation/results.json \
+  --output-dir results/backend_ablation
+```
 
 ## Re-run the experiments
 
@@ -133,7 +133,7 @@ This checks out `paper_results/paper_repos/{matplotlib,numpy,pandas,tensorflow}.
 
 ### Prerequisite: Linux kernel repository (for Linux-based experiments)
 
-The four smaller repositories (`numpy`, `matplotlib`, `pandas`, `tensorflow`) are bundled under `paper_results/paper_repos/`. The Linux kernel repository is not bundled; to re-run **Table III** (Linux date span / merge breakdown), **Figure 1 (`prm_vs_drillrs_churn_scaling`)**, **`cache_ablation`**, or **RQ3 (`rq3_linux_churn_policies`)** from scratch, clone it and pin `HEAD` to the commit recorded in `paper_results/experiments/rq3_linux_churn_policies/rq3_linux_churn_policies.json`:
+The four smaller repositories (`numpy`, `matplotlib`, `pandas`, `tensorflow`) are tracked as submodules under `paper_results/paper_repos/`. The Linux kernel repository is not bundled; to re-run **Table III** (Linux date span / merge breakdown), **Figure 5 (`prm_vs_drillrs_churn_scaling`)**, **Table VI (`cache_ablation`)**, or **Table VII (`rq3_linux_churn_policies`)** from scratch, clone it and pin `HEAD` to the commit recorded in `paper_results/experiments/rq3_linux_churn_policies/rq3_linux_churn_policies.json`:
 
 ```bash
 git clone --bare https://github.com/torvalds/linux.git /path/to/linux.git
@@ -144,9 +144,9 @@ git -C /path/to/linux.git symbolic-ref HEAD refs/heads/master
 ### Table III: Analyzed repositories commit and merge statistics (from scratch)
 
 Table III aggregates outputs from the experiments below:
-1. Run **Figure 2 (`merge_pies`)** below to produce `results/merge_pies/merge_breakdown.csv`.
-2. Run **Table V (`heseding`)** below to produce `results/heseding/results_heseding.json` (used for the first-parent commit counts).
-3. Run **RQ3 (`rq3_linux_churn_policies`)** below to produce `results/rq3_linux_churn_policies/rq3_linux_churn_policies.json` (used for Linux commit counts).
+1. Run **Supplementary: `merge_pies`** below to produce `results/merge_pies/merge_breakdown.csv`.
+2. Run **Table V & Figure 4 (`heseding`)** below to produce `results/heseding/results_heseding.json` (used for the first-parent commit counts).
+3. Run **Table VII (`rq3_linux_churn_policies`)** below to produce `results/rq3_linux_churn_policies/rq3_linux_churn_policies.json` (used for Linux commit counts).
 4. Compute the Linux merge breakdown with `experiments/merge_pies/run_merge_pies_drill.py --repo-paths /path/to/linux.git --output-dir results/linux_merge_pies`.
 
 Then render Table III from the freshly generated files:
@@ -187,9 +187,9 @@ Then render Table IV from the freshly generated CSV:
 python3 experiments/synthetic_repos/helpers/print_table.py results/synthetic_repos/results.csv
 ```
 
-### Figure 2: Merge-type breakdown pie charts (from scratch)
+### Supplementary: Merge-type breakdown pie charts (`merge_pies`, from scratch)
 
-Compute the full-history merge classification across `pandas`, `numpy`, `matplotlib`, and `tensorflow` using `drill-rs` and regenerate the CSV, JSON, and pie charts:
+Compute the full-history merge classification across `pandas`, `numpy`, `matplotlib`, and `tensorflow` using `drill-rs` and regenerate the CSV (used by **Table III**), JSON, and pie charts:
 
 ```bash
 python3 experiments/merge_pies/run_merge_pies.py \
@@ -200,7 +200,7 @@ python3 experiments/merge_pies/run_merge_pies.py \
 
 You can restrict the repositories with `--repos <name>...` or adjust parallelism with `--threads <n>`. (Note: `tensorflow` dominates runtime, taking ~15 minutes on a multi-core machine.)
 
-### Table V & Figure 3: DAG coverage and commit-iteration throughput (from scratch)
+### Table V & Figure 4: DAG coverage and commit-iteration throughput (from scratch)
 
 Run the Heseding et al. (MSR '22) commit-iteration benchmark across the four repositories (the paper reports medians over 80 runs):
 
@@ -211,7 +211,7 @@ python3 reproduction_studies/heseding2022_commit_iteration_throughput/run.py \
   --output results/heseding/results_heseding.json
 ```
 
-Then render Table V and plot Figure 3 from the freshly generated JSON:
+Then render Table V and plot Figure 4 from the freshly generated JSON:
 
 ```bash
 python3 reproduction_studies/heseding2022_commit_iteration_throughput/print_table.py \
@@ -222,9 +222,9 @@ python3 reproduction_studies/heseding2022_commit_iteration_throughput/plot.py \
   --output-dir results/heseding
 ```
 
-### Backend ablation (`backend_ablation`, from scratch)
+### Supplementary: Backend ablation (`backend_ablation`, from scratch; feeds Figure 4)
 
-Compare `drill-rs` with `gix` vs. `git2` backends across the cached repositories:
+Compare `drill-rs` with `gix` vs. `git2` backends across the cached repositories (its `git2` runs supply the `drill-rs (libgit2)` series in **Figure 4**):
 
 ```bash
 python3 experiments/backend_ablation/run_ablation.py \
@@ -244,7 +244,7 @@ python3 experiments/backend_ablation/plot_ablation.py \
   --output-dir results/backend_ablation
 ```
 
-### Multi-core churn scaling (`prm_vs_drillrs_churn_scaling`, from scratch)
+### Figure 5: Multi-core churn scaling (`prm_vs_drillrs_churn_scaling`, from scratch)
 
 Run the scaling benchmark comparing `drill-rs` and `pyrepositoryminer` across thread/worker counts against a local Linux kernel repository (or any other local Git repository):
 
@@ -259,7 +259,7 @@ python3 experiments/prm_vs_drillrs_churn_scaling/bench_scaling.py \
 
 Optional flags include `--tools drill-rs,prm`, `--stage-dir <ramdisk-dir>`, `--memory-probe {auto,cgroup,smaps}`, `--timeout <seconds>`, and `--resume`.
 
-Then summarize and plot the figures from the newly generated JSON:
+Then summarize and plot Figure 5 from the newly generated JSON:
 
 ```bash
 python3 experiments/prm_vs_drillrs_churn_scaling/plot_scaling.py \
@@ -267,7 +267,7 @@ python3 experiments/prm_vs_drillrs_churn_scaling/plot_scaling.py \
   --out-dir results/prm_vs_drillrs_churn_scaling
 ```
 
-### PRM libgit2 cache ablation (`cache_ablation`, from scratch)
+### Table VI: PRM libgit2 cache ablation (`cache_ablation`, from scratch)
 
 This benchmark requires `systemd-run` (cgroup v2 memory accounting) and a local Linux kernel repository checked out at the expected commit (check with `--preflight` first):
 
@@ -281,7 +281,7 @@ python3 experiments/cache_ablation/run.py \
 
 Optional flags include `--shm-repo <path>` (default: `/dev/shm/linux_cache_ablation`), `--head <sha>`, `--only <run_id>...`, `--include-smt`, `--sample-pss`, and `--no-perf`. Outputs (`*.json`, `summary.csv`, `summary.md`) are written to `experiments/cache_ablation/results/`.
 
-Then plot the figures and regenerate summaries from the newly generated JSON files:
+Then plot the companion figures and regenerate Table VI summaries from the newly generated JSON files:
 
 ```bash
 python3 experiments/cache_ablation/plot_ablation.py \
@@ -289,7 +289,7 @@ python3 experiments/cache_ablation/plot_ablation.py \
   --output-dir results/cache_ablation
 ```
 
-### RQ3: Linux kernel churn across traversal & merge policies (`rq3_linux_churn_policies`, from scratch)
+### Table VII: Linux kernel churn across traversal & merge policies (`rq3_linux_churn_policies`, from scratch)
 
 Run `drill-rs` across `fp_walk__first_parent`, `full_dag__skip`, and `full_dag__net` on a local Linux kernel repository:
 
