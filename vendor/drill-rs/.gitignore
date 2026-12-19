@@ -1,0 +1,9 @@
+target
+test_data
+.direnv
+result
+benchmarks/.cache/
+benchmarks/results/
+experiments/synthetic_repos/repos/
+*__pycache__/
+python/drill_rs/drill_rs.cpython-313-x86_64-linux-gnu.so

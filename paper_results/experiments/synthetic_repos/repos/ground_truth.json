@@ -1,0 +1,189 @@
+{
+  "base_seed": 42,
+  "repos": {
+    "linear_squash": {
+      "seed": 42,
+      "total_commits": 16,
+      "first_parent_commits": 16,
+      "merges": 0,
+      "octopus_merges": 0,
+      "evil_merges": 0,
+      "policies": {
+        "full_dag__skip": {
+          "commits": 16,
+          "additions": 507,
+          "deletions": 128,
+          "total_churn": 635
+        },
+        "evil_merge_delta": {
+          "commits": 0,
+          "additions": 0,
+          "deletions": 0,
+          "total_churn": 0
+        },
+        "full_dag__net": {
+          "commits": 16,
+          "additions": 507,
+          "deletions": 128,
+          "total_churn": 635
+        },
+        "full_dag__first_parent": {
+          "commits": 16,
+          "additions": 507,
+          "deletions": 128,
+          "total_churn": 635
+        },
+        "full_dag__all_parents": {
+          "commits": 16,
+          "additions": 507,
+          "deletions": 128,
+          "total_churn": 635
+        },
+        "fp_walk__first_parent": {
+          "commits": 16,
+          "additions": 507,
+          "deletions": 128,
+          "total_churn": 635
+        }
+      }
+    },
+    "two_parent_merges": {
+      "seed": 43,
+      "total_commits": 29,
+      "first_parent_commits": 13,
+      "merges": 6,
+      "octopus_merges": 0,
+      "evil_merges": 0,
+      "policies": {
+        "full_dag__skip": {
+          "commits": 29,
+          "additions": 443,
+          "deletions": 78,
+          "total_churn": 521
+        },
+        "evil_merge_delta": {
+          "commits": 0,
+          "additions": 0,
+          "deletions": 0,
+          "total_churn": 0
+        },
+        "full_dag__net": {
+          "commits": 29,
+          "additions": 443,
+          "deletions": 78,
+          "total_churn": 521
+        },
+        "full_dag__first_parent": {
+          "commits": 29,
+          "additions": 702,
+          "deletions": 78,
+          "total_churn": 780
+        },
+        "full_dag__all_parents": {
+          "commits": 29,
+          "additions": 801,
+          "deletions": 119,
+          "total_churn": 920
+        },
+        "fp_walk__first_parent": {
+          "commits": 13,
+          "additions": 406,
+          "deletions": 41,
+          "total_churn": 447
+        }
+      }
+    },
+    "octopus_merges": {
+      "seed": 44,
+      "total_commits": 20,
+      "first_parent_commits": 7,
+      "merges": 3,
+      "octopus_merges": 3,
+      "evil_merges": 0,
+      "policies": {
+        "full_dag__skip": {
+          "commits": 20,
+          "additions": 373,
+          "deletions": 38,
+          "total_churn": 411
+        },
+        "evil_merge_delta": {
+          "commits": 0,
+          "additions": 0,
+          "deletions": 0,
+          "total_churn": 0
+        },
+        "full_dag__net": {
+          "commits": 20,
+          "additions": 373,
+          "deletions": 38,
+          "total_churn": 411
+        },
+        "full_dag__first_parent": {
+          "commits": 20,
+          "additions": 625,
+          "deletions": 38,
+          "total_churn": 663
+        },
+        "full_dag__all_parents": {
+          "commits": 20,
+          "additions": 1252,
+          "deletions": 95,
+          "total_churn": 1347
+        },
+        "fp_walk__first_parent": {
+          "commits": 7,
+          "additions": 354,
+          "deletions": 19,
+          "total_churn": 373
+        }
+      }
+    },
+    "evil_merges": {
+      "seed": 45,
+      "total_commits": 14,
+      "first_parent_commits": 9,
+      "merges": 4,
+      "octopus_merges": 0,
+      "evil_merges": 4,
+      "policies": {
+        "full_dag__skip": {
+          "commits": 14,
+          "additions": 176,
+          "deletions": 15,
+          "total_churn": 191
+        },
+        "evil_merge_delta": {
+          "commits": 4,
+          "additions": 39,
+          "deletions": 17,
+          "total_churn": 56
+        },
+        "full_dag__net": {
+          "commits": 14,
+          "additions": 215,
+          "deletions": 32,
+          "total_churn": 247
+        },
+        "full_dag__first_parent": {
+          "commits": 14,
+          "additions": 293,
+          "deletions": 32,
+          "total_churn": 325
+        },
+        "full_dag__all_parents": {
+          "commits": 14,
+          "additions": 359,
+          "deletions": 57,
+          "total_churn": 416
+        },
+        "fp_walk__first_parent": {
+          "commits": 9,
+          "additions": 212,
+          "deletions": 29,
+          "total_churn": 241
+        }
+      }
+    }
+  }
+}

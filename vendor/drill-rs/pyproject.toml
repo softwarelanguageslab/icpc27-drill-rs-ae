@@ -1,0 +1,27 @@
+[build-system]
+requires = ["maturin>=1.9,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "drill-rs"
+requires-python = ">=3.10"
+classifiers = [
+    "Programming Language :: Rust",
+    "Programming Language :: Python :: Implementation :: CPython",
+    "Programming Language :: Python :: Implementation :: PyPy",
+]
+dynamic = ["version"]
+
+[project.optional-dependencies]
+bench = [
+    "pydriller>=2.6",
+    "pyrepositoryminer>=0.9.1",
+    "gitpython>=3.1",
+    "pygit2>=1.15",
+    "rich>=13.0",
+    "matplotlib>=3.8",
+]
+
+[tool.maturin]
+features = ["pyo3/extension-module"]
+python-source = "python"

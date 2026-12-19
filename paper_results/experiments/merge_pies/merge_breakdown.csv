@@ -1,0 +1,5 @@
+repo,total_commits,total_merges,clean_2parent,evil_merges,octopus_merges,evil_octopus,clean_2parent_pct,evil_merges_pct,octopus_merges_pct,iter_wall_s,merge_wall_s,elapsed_s
+pandas,40062,3172,2701,471,0,0,85.1513,14.8487,0.0,0.178,2.403,2.581
+numpy,42720,10358,9567,791,0,0,92.3634,7.6366,0.0,0.186,22.472,22.66
+matplotlib,55741,17518,16011,1507,0,1,91.3974,8.6026,0.0,0.4,44.901,45.302
+tensorflow,204992,14538,9172,5366,0,0,63.0898,36.9102,0.0,1.114,883.025,884.141

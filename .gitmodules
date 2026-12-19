@@ -1,0 +1,12 @@
+[submodule "paper_results/paper_repos/matplotlib.git"]
+	path = paper_results/paper_repos/matplotlib.git
+	url = https://github.com/matplotlib/matplotlib.git
+[submodule "paper_results/paper_repos/numpy.git"]
+	path = paper_results/paper_repos/numpy.git
+	url = https://github.com/numpy/numpy.git
+[submodule "paper_results/paper_repos/pandas.git"]
+	path = paper_results/paper_repos/pandas.git
+	url = https://github.com/pandas-dev/pandas.git
+[submodule "paper_results/paper_repos/tensorflow.git"]
+	path = paper_results/paper_repos/tensorflow.git
+	url = https://github.com/tensorflow/tensorflow.git

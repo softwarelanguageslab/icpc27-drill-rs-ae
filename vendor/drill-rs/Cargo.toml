@@ -1,0 +1,51 @@
+[package]
+name = "drill-rs"
+version = "0.1.0"
+edition = "2024"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+[lib]
+name = "drill_rs"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+aho-corasick = "1.1.5"
+crossbeam-channel = "0.5.17"
+git2 = "0.20.4"
+gix = { version = "0.90.0", default-features = false, features = [
+    "max-performance",
+    "blob-diff",
+    "revision",
+    "sha1",
+] }
+pyo3 = "0.25.0"
+rayon = "1.12.0"
+regex = "1.13.2"
+
+[[example]]
+name = "basic_walk"
+path = "examples/rust/basic_walk.rs"
+
+[[example]]
+name = "filter_and_backends"
+path = "examples/rust/filter_and_backends.rs"
+
+[[example]]
+name = "rule_filter"
+path = "examples/rust/rule_filter.rs"
+
+[[example]]
+name = "streaming_walk"
+path = "examples/rust/streaming_walk.rs"
+
+[[example]]
+name = "evil_merge_analysis"
+path = "examples/rust/evil_merge_analysis.rs"
+
+[[example]]
+name = "commit_count_stream"
+path = "examples/rust/commit_count_stream.rs"
+
+[[example]]
+name = "range_walk"
+path = "examples/rust/range_walk.rs"

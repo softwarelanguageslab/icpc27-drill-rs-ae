@@ -1,0 +1,13 @@
+*__pycache__/
+*.pyc
+*.pytest_cache
+*.ruff_cache
+*.venv
+
+*.direnv
+
+# new results
+results
+
+# generated synthetic repositories (recreate with generate_repos.py --seed 42)
+paper_results/experiments/synthetic_repos/repos/

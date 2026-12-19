@@ -1,0 +1,4 @@
+[skip] fp_walk__first_parent already recorded
+[skip] full_dag__skip already recorded
+[start] full_dag__net (traversal=full_dag, merge=net)
+[done]  full_dag__net: commits=1,509,947 +98,927,336/-54,094,714 wall=1645.936s

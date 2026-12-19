@@ -1,0 +1,61 @@
+seed,repo,tool,mode,elapsed_s,commits,commits_per_s,files_changed,additions,deletions,total_churn
+42,linear_squash,pydriller,insertions,0.049129,16,325.67,40,507,128,635
+42,linear_squash,pydriller,modified_files,0.026217,16,610.28,40,507,128,635
+42,linear_squash,git-cli,skip,0.001893,16,8451.1,40,507,128,635
+42,linear_squash,git-cli,first_parent,0.001585,16,10096.03,40,507,128,635
+42,linear_squash,git-cli,all_parents,0.001538,16,10402.55,40,507,128,635
+42,linear_squash,git-cli,combined,0.001477,16,10831.49,40,507,128,635
+42,linear_squash,git-cli,remerge,0.001342,16,11922.6,40,507,128,635
+42,linear_squash,drill-rs,"gix, tp=first_parent, first_parent",0.001475,16,10846.79,40,507,128,635
+42,linear_squash,drill-rs,"gix, first_parent",0.00092,16,17389.26,40,507,128,635
+42,linear_squash,drill-rs,"gix, skip",0.001145,16,13968.74,40,507,128,635
+42,linear_squash,drill-rs,"gix, net",0.000781,16,20487.32,40,507,128,635
+42,linear_squash,pyrepositoryminer,paper-default,0.023979,16,667.25,40,507,128,635
+42,linear_squash,pyrepositoryminer,"full-dag, first_parent",0.018782,16,851.87,40,507,128,635
+42,linear_squash,pyrepositoryminer,"full-dag, skip_merge",0.018465,16,866.51,40,507,128,635
+42,linear_squash,pyrepositoryminer,"full-dag, all_parents",0.019437,16,823.15,40,507,128,635
+42,two_parent_merges,pydriller,insertions,0.071052,29,408.15,34,702,78,780
+42,two_parent_merges,pydriller,modified_files,0.031916,29,908.64,34,443,78,521
+42,two_parent_merges,git-cli,skip,0.001881,29,15414.61,34,443,78,521
+42,two_parent_merges,git-cli,first_parent,0.001239,13,10490.24,26,406,41,447
+42,two_parent_merges,git-cli,all_parents,0.001588,29,18262.03,56,801,119,920
+42,two_parent_merges,git-cli,combined,0.001398,29,20745.63,48,702,78,780
+42,two_parent_merges,git-cli,remerge,0.002061,29,14067.49,34,443,78,521
+42,two_parent_merges,drill-rs,"gix, tp=first_parent, first_parent",0.001163,13,11180.22,26,406,41,447
+42,two_parent_merges,drill-rs,"gix, first_parent",0.001067,29,27177.12,48,702,78,780
+42,two_parent_merges,drill-rs,"gix, skip",0.001004,29,28894.05,34,443,78,521
+42,two_parent_merges,drill-rs,"gix, net",0.00177,29,16379.79,34,443,78,521
+42,two_parent_merges,pyrepositoryminer,paper-default,0.022924,13,567.08,26,406,41,447
+42,two_parent_merges,pyrepositoryminer,"full-dag, first_parent",0.021557,29,1345.25,48,702,78,780
+42,two_parent_merges,pyrepositoryminer,"full-dag, skip_merge",0.022333,29,1298.52,34,443,78,521
+42,two_parent_merges,pyrepositoryminer,"full-dag, all_parents",0.022553,29,1285.84,56,801,119,920
+42,octopus_merges,pydriller,insertions,0.054621,20,366.16,24,625,38,663
+42,octopus_merges,pydriller,modified_files,0.026857,20,744.69,24,373,38,411
+42,octopus_merges,git-cli,skip,0.001701,20,11756.53,24,373,38,411
+42,octopus_merges,git-cli,first_parent,0.001349,7,5189.31,20,354,19,373
+42,octopus_merges,git-cli,all_parents,0.001485,20,13467.85,75,1252,95,1347
+42,octopus_merges,git-cli,combined,0.001383,20,14461.7,38,625,38,663
+42,octopus_merges,git-cli,remerge,0.001128,20,17736.69,24,373,38,411
+42,octopus_merges,drill-rs,"gix, tp=first_parent, first_parent",0.001056,7,6628.48,20,354,19,373
+42,octopus_merges,drill-rs,"gix, first_parent",0.00091,20,21982.2,38,625,38,663
+42,octopus_merges,drill-rs,"gix, skip",0.000753,20,26544.28,24,373,38,411
+42,octopus_merges,drill-rs,"gix, net",0.001785,20,11203.17,24,373,38,411
+42,octopus_merges,pyrepositoryminer,paper-default,0.024276,7,288.35,20,354,19,373
+42,octopus_merges,pyrepositoryminer,"full-dag, first_parent",0.02247,20,890.08,38,625,38,663
+42,octopus_merges,pyrepositoryminer,"full-dag, skip_merge",0.019196,20,1041.88,24,373,38,411
+42,octopus_merges,pyrepositoryminer,"full-dag, all_parents",0.018818,20,1062.81,75,1252,95,1347
+42,evil_merges,pydriller,insertions,0.03485,14,401.72,15,293,32,325
+42,evil_merges,pydriller,modified_files,0.018554,14,754.57,15,176,15,191
+42,evil_merges,git-cli,skip,0.002062,14,6788.54,15,176,15,191
+42,evil_merges,git-cli,first_parent,0.001842,9,4884.93,18,212,29,241
+42,evil_merges,git-cli,all_parents,0.002209,14,6337.07,32,359,57,416
+42,evil_merges,git-cli,combined,0.002095,14,6683.19,25,293,32,325
+42,evil_merges,git-cli,remerge,0.003101,14,4514.58,19,215,32,247
+42,evil_merges,drill-rs,"gix, tp=first_parent, first_parent",0.001615,9,5574.47,18,212,29,241
+42,evil_merges,drill-rs,"gix, first_parent",0.001317,14,10633.27,25,293,32,325
+42,evil_merges,drill-rs,"gix, skip",0.001258,14,11129.55,15,176,15,191
+42,evil_merges,drill-rs,"gix, net",0.00241,14,5809.59,19,215,28,243
+42,evil_merges,pyrepositoryminer,paper-default,0.022504,9,399.92,18,212,29,241
+42,evil_merges,pyrepositoryminer,"full-dag, first_parent",0.043985,14,318.29,25,293,32,325
+42,evil_merges,pyrepositoryminer,"full-dag, skip_merge",0.016925,14,827.2,15,176,15,191
+42,evil_merges,pyrepositoryminer,"full-dag, all_parents",0.021096,14,663.65,32,359,57,416

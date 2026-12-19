@@ -1,0 +1,2 @@
+repo,total_commits,total_merges,clean_2parent,evil_merges,octopus_merges,clean_2parent_pct,evil_merges_pct,octopus_merges_pct,elapsed_s
+linux,1509947,114033,92825,19376,1832,81.4019,16.9916,1.6066,1724.82

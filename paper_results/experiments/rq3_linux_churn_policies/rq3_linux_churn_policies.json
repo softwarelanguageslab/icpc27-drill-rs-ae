@@ -1,0 +1,42 @@
+{
+  "repo": "/home/estak/linux/linux",
+  "head_sha": "07aa4b02beee4a457f4d96b3a26d1a51faa2538f",
+  "threads": 96,
+  "policies": {
+    "fp_walk__first_parent": {
+      "traversal_policy": "first_parent",
+      "merge_policy": "first_parent",
+      "commits": 77839,
+      "additions": 92332301,
+      "deletions": 47740345,
+      "net_lines": 44591956,
+      "work_wall_s": 9.111,
+      "commits_per_s": 8543.5
+    },
+    "full_dag__skip": {
+      "traversal_policy": "full_dag",
+      "merge_policy": "skip",
+      "commits": 1509947,
+      "additions": 98625671,
+      "deletions": 54029932,
+      "net_lines": 44595739,
+      "work_wall_s": 119.08,
+      "commits_per_s": 12680.06
+    },
+    "full_dag__net": {
+      "traversal_policy": "full_dag",
+      "merge_policy": "net",
+      "commits": 1509947,
+      "additions": 98927336,
+      "deletions": 54094714,
+      "net_lines": 44832622,
+      "evil_merges": 19376,
+      "evil_additions": 301665,
+      "evil_deletions": 64782,
+      "merge_net_wall_s": 1526.856,
+      "net_threads": 48,
+      "work_wall_s": 1645.936,
+      "commits_per_s": 917.38
+    }
+  }
+}

@@ -1,0 +1,740 @@
+{
+  "repo": "/dev/shm/linux_cache_ablation",
+  "head_sha": "07aa4b02beee4a457f4d96b3a26d1a51faa2538f",
+  "workers": 48,
+  "cache_mib": "4",
+  "chunksize": 1,
+  "wall_s": 1493.871896,
+  "work_wall_s": 1493.82454,
+  "throughput_cps": 1010.79,
+  "commits": 1509947,
+  "additions": 1339862398,
+  "deletions": 739808517,
+  "parity_checked": true,
+  "parity_warning": null,
+  "parent_cache_before": {
+    "current_bytes": 0,
+    "allowed_bytes": 4194304
+  },
+  "parent_cache_after": {
+    "current_bytes": 4185182,
+    "allowed_bytes": 4194304
+  },
+  "worker_meta": {
+    "chunksize": 1,
+    "worker_count_observed": 48,
+    "commits_min": 30000,
+    "commits_median": 30000.0,
+    "commits_max": 32000,
+    "elapsed_min_s": 1326.279,
+    "elapsed_median_s": 1402.817,
+    "elapsed_max_s": 1485.261,
+    "max_cached_current_bytes": 4194289,
+    "max_cached_allowed_bytes": 4194304,
+    "workers": [
+      {
+        "pid": 3179907,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1396.2904,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4194177,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179908,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1377.800217,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4193612,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179909,
+        "cache_mib": "4",
+        "commits": 32000,
+        "elapsed_s": 1473.590912,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4193675,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179910,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1409.932226,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4194289,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179911,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1370.966433,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4193099,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179912,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1461.106465,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4193952,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179913,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1400.27378,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4192762,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179914,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1345.603049,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4193505,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179915,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1362.912163,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4193665,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179916,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1380.34893,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4194029,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179917,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1430.16792,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4193897,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179918,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1342.091208,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4194285,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179919,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1403.464581,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4193753,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179920,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1402.701691,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4193787,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179921,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1403.137459,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4192679,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179922,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1364.017392,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4193396,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179923,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1431.92061,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4193215,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179924,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1432.323448,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4192959,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179925,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1400.721507,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4193362,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179926,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1362.965747,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4193454,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179927,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1350.478274,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4194063,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179928,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1411.454082,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4193706,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179929,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1410.94765,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4193670,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179930,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1345.709882,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4193745,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179931,
+        "cache_mib": "4",
+        "commits": 32000,
+        "elapsed_s": 1485.261378,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4194139,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179932,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1425.466521,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4194146,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179933,
+        "cache_mib": "4",
+        "commits": 32000,
+        "elapsed_s": 1452.861707,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4194035,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179934,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1326.278921,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4193977,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179935,
+        "cache_mib": "4",
+        "commits": 32000,
+        "elapsed_s": 1485.241442,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4193789,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179936,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1410.193565,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4194090,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179937,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1406.172314,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4194010,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179938,
+        "cache_mib": "4",
+        "commits": 32000,
+        "elapsed_s": 1443.99254,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4194192,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179939,
+        "cache_mib": "4",
+        "commits": 32000,
+        "elapsed_s": 1469.155323,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4193261,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179940,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1373.273869,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4194098,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179941,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1383.309854,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4193451,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179942,
+        "cache_mib": "4",
+        "commits": 32000,
+        "elapsed_s": 1453.999708,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4194092,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179943,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1462.021579,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4193652,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179944,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1356.462104,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4193886,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179945,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1401.41623,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4193576,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179946,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1372.899191,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4194286,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179947,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1346.65862,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4193030,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179948,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1376.036042,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4194246,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179949,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1355.885648,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4193984,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179950,
+        "cache_mib": "4",
+        "commits": 32000,
+        "elapsed_s": 1478.671599,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4193220,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179951,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1433.657707,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4193841,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179952,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1402.932878,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4193844,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179953,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1428.165704,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4192435,
+          "allowed_bytes": 4194304
+        }
+      },
+      {
+        "pid": 3179954,
+        "cache_mib": "4",
+        "commits": 30000,
+        "elapsed_s": 1379.437464,
+        "cache_before": {
+          "current_bytes": 0,
+          "allowed_bytes": 4194304
+        },
+        "cache_after": {
+          "current_bytes": 4193606,
+          "allowed_bytes": 4194304
+        }
+      }
+    ]
+  },
+  "run_id": "48t_4m",
+  "block": "B",
+  "rep": 1,
+  "timestamp_utc": "2026-12-19T04:35:03.687611+00:00",
+  "pin_meta": null,
+  "systemd_mode": "user",
+  "cgroup_path": "/sys/fs/cgroup/user.slice/user-1285.slice/user@1285.service/app.slice/prm-ablation-48t_4m-c2e4dd.scope",
+  "cgroup_samples": 1495,
+  "cgroup_memory_peak_bytes": 6482006016,
+  "peak_memory_stat": {
+    "anon": 5784494080,
+    "file": 221184,
+    "kernel": 683376640,
+    "pagetables": 673210368,
+    "slab": 5979768
+  },
+  "peak_pss_bytes": null,
+  "peak_pss_anon_bytes": null,
+  "iowait_pct": 0.0,
+  "perf_status": "ok",
+  "perf_delay_s": 180,
+  "perf_summary": {
+    "git_cache_symbols_pct": 10.05,
+    "zlib_inflate_symbols_pct": 7.71,
+    "cycles": 3457369929803,
+    "instructions": 8960855122379,
+    "ipc": 2.5918,
+    "llc_loads": 6826798710,
+    "llc_load_misses": 4301717493,
+    "llc_load_miss_rate": 0.630122
+  }
+}
