@@ -4,23 +4,27 @@ Below are two ways to re-create the tables and figures in the paper.
 
 ## Requirements
 
-This artificat assumes Linux or macOS (although we have not tried it on the latter). Furthermore, although Windows is not supoprted, it should be possible to run the experiments in WSL2 but _we give no guarantees of that being the case_.
+This artifact assumes Linux or macOS (although we have not tried it on the latter). Windows is not supported; it may be possible to run the experiments in WSL2, but *we give no guarantees of that being the case*.
 
-On a normal Linux distributon, you will need :
+On a standard Linux distribution, you will need:
 
+- `git`
 - Rust >= 1.72 (for `drill-rs`)
-- maturin >= 1.0 (for the Python bindings of `drill-rs`)
+- `maturin >= 1.9, < 2.0` (for the Python bindings of `drill-rs`)
 - Python >= 3.11 (for `pyrepositoryminer` and the experiment scripts)
+- A C compiler, `pkg-config`, and OpenSSL development headers (if building `git2` / `pygit2` from source)
 
-If you use Nix with flakes, you can just use the provided fake `flake.nix` to enter a development shell with all dependencies installed.
+If you use Nix with flakes, you can use the provided `flake.nix` (`nix develop`) to enter a development shell with all dependencies installed.
 
-### If you want to use drill-rs
+### Installing `drill-rs` and Python dependencies
 
-Given the above requirements, you can install it via cargo for the native version or via maturin for the Python bindings:
+Create and activate a virtual environment, then build `drill-rs` in release mode and install the experiment dependencies (`bench` extra in `vendor/drill-rs/pyproject.toml`: `pydriller`, `pyrepositoryminer`, `gitpython`, `pygit2`, `rich`, `matplotlib`):
 
 ```bash
-uv venv <venv_name> # or python -m venv <venv_name>
-maturin develop --release
+python3 -m venv .venv # or: uv venv .venv
+source .venv/bin/activate
+pip install "maturin>=1.9,<2.0"
+maturin develop --release -m vendor/drill-rs/Cargo.toml --extras bench
 ```
 
 ## Re-create the tables and figures
@@ -99,22 +103,12 @@ python3 experiments/prm_vs_drillrs_churn_scaling/plot_scaling.py \
 
 ### PRM libgit2 cache ablation (`cache_ablation`)
 
-There is no figure/plot script for `cache_ablation`; the precomputed per-cell JSONs and summaries (`summary.csv`, `summary.md`) live in `paper_results/experiments/cache_ablation/`. To regenerate `summary.csv` and `summary.md` into `results/cache_ablation/` from those saved JSON files:
+To quickly re-plot `fig_cache_ablation.{png,svg,pdf}`, `fig_cache_ablation_single_col.{png,svg,pdf}`, and regenerate `summary.{csv,md}` into `results/cache_ablation/` from the saved JSON files in `paper_results/experiments/cache_ablation/`:
 
 ```bash
-python3 -c '
-import json, sys
-from pathlib import Path
-sys.path.insert(0, "experiments/cache_ablation")
-from run import _write_summaries
-src = Path("paper_results/experiments/cache_ablation")
-dst = Path("results/cache_ablation")
-dst.mkdir(parents=True, exist_ok=True)
-order = ["48t_def", "48t_off", "64t_off", "96t_off", "96t_def", "48t_4m", "48t_64m"]
-records = [json.loads((src / f"{rid}.json").read_text()) for rid in order if (src / f"{rid}.json").exists()]
-_write_summaries(dst, records)
-print((dst / "summary.md").read_text())
-'
+python3 experiments/cache_ablation/plot_ablation.py \
+  --input-dir paper_results/experiments/cache_ablation \
+  --output-dir results/cache_ablation
 ```
 
 ### RQ3: Linux kernel churn across traversal & merge policies (`rq3_linux_churn_policies`)
@@ -286,6 +280,14 @@ python3 experiments/cache_ablation/run.py \
 ```
 
 Optional flags include `--shm-repo <path>` (default: `/dev/shm/linux_cache_ablation`), `--head <sha>`, `--only <run_id>...`, `--include-smt`, `--sample-pss`, and `--no-perf`. Outputs (`*.json`, `summary.csv`, `summary.md`) are written to `experiments/cache_ablation/results/`.
+
+Then plot the figures and regenerate summaries from the newly generated JSON files:
+
+```bash
+python3 experiments/cache_ablation/plot_ablation.py \
+  --input-dir experiments/cache_ablation/results \
+  --output-dir results/cache_ablation
+```
 
 ### RQ3: Linux kernel churn across traversal & merge policies (`rq3_linux_churn_policies`, from scratch)
 
